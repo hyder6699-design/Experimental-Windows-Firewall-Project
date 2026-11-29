@@ -1,0 +1,15 @@
+
+TimeCreated              Id Message                                                 
+-----------              -- -------                                                 
+11/28/2026 12:32:28 PM 4950 A Windows Firewall setting was changed.                 
+11/28/2026 12:32:28 PM 4950 A Windows Firewall setting was changed.                 
+11/28/2026 12:32:29 PM 4950 A Windows Firewall setting was changed.                 
+11/28/2026 12:32:56 PM 5157 The Windows Filtering Platform has blocked a connection.
+11/28/2026 12:32:56 PM 5157 The Windows Filtering Platform has blocked a connection.
+11/28/2026 12:32:56 PM 5157 The Windows Filtering Platform has blocked a connection.
+11/28/2026 12:32:56 PM 5157 The Windows Filtering Platform has blocked a connection.
+11/28/2026 12:32:56 PM 5157 The Windows Filtering Platform has blocked a connection.
+11/28/2026 12:32:57 PM 5157 The Windows Filtering Platform has blocked a connection.
+
+
+

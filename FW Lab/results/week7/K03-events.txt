@@ -1,0 +1,13 @@
+
+TimeCreated              Id Message                                                                    
+-----------              -- -------                                                                    
+11/28/2026 12:46:46 PM 4946 A change was made to the Windows Firewall exception list. A rule was added.
+11/28/2026 12:47:14 PM 5157 The Windows Filtering Platform has blocked a connection.                   
+11/28/2026 12:47:14 PM 5157 The Windows Filtering Platform has blocked a connection.                   
+11/28/2026 12:47:14 PM 5157 The Windows Filtering Platform has blocked a connection.                   
+11/28/2026 12:47:14 PM 5157 The Windows Filtering Platform has blocked a connection.                   
+11/28/2026 12:47:14 PM 5157 The Windows Filtering Platform has blocked a connection.                   
+11/28/2026 12:47:15 PM 5157 The Windows Filtering Platform has blocked a connection.                   
+
+
+

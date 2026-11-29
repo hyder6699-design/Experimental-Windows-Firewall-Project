@@ -1,0 +1,12 @@
+
+TimeCreated             Id Message                                                 
+-----------             -- -------                                                 
+11/28/2026 1:07:04 PM 5157 The Windows Filtering Platform has blocked a connection.
+11/28/2026 1:07:04 PM 5157 The Windows Filtering Platform has blocked a connection.
+11/28/2026 1:07:04 PM 5157 The Windows Filtering Platform has blocked a connection.
+11/28/2026 1:07:04 PM 5157 The Windows Filtering Platform has blocked a connection.
+11/28/2026 1:07:04 PM 5157 The Windows Filtering Platform has blocked a connection.
+11/28/2026 1:07:05 PM 5157 The Windows Filtering Platform has blocked a connection.
+
+
+
