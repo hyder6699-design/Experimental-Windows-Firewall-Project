@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Sun Nov 29 12:34:28 2026 as: /usr/lib/nmap/nmap -Pn -sU -&#45;reason -p 137,138,161,500 -oA ../results/scans/20261129-123427-week8-srv01-netsh-udp 10.10.10.22 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -Pn -sU -&#45;reason -p 137,138,161,500 -oA ../results/scans/20261129-123427-week8-srv01-netsh-udp 10.10.10.22" start="1795973668" startstr="Sun Nov 29 12:34:28 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="udp" protocol="udp" numservices="4" services="137-138,161,500"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.10.22" addrtype="ipv4"/>
+<address addr="00:0C:29:00:6C:E1" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1795973668" endtime="1795973670"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.10.22" addrtype="ipv4"/>
+<address addr="00:0C:29:00:6C:E1" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="udp" portid="137"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="netbios-ns" method="table" conf="3"/></port>
+<port protocol="udp" portid="138"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="netbios-dgm" method="table" conf="3"/></port>
+<port protocol="udp" portid="161"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="snmp" method="table" conf="3"/></port>
+<port protocol="udp" portid="500"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="isakmp" method="table" conf="3"/></port>
+</ports>
+<times srtt="734" rttvar="5000" to="100000"/>
+</host>
+<runstats><finished time="1795973670" timestr="Sun Nov 29 12:34:30 2026" summary="Nmap done at Sun Nov 29 12:34:30 2026; 1 IP address (1 host up) scanned in 1.49 seconds" elapsed="1.49" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

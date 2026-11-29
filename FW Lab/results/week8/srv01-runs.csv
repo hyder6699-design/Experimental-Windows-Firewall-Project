@@ -1,0 +1,5 @@
+"Time","Method","Run","Target","ScriptReportedOK","ScriptSeconds","EffectiveSeconds","Converged","SettingsPass","SettingsTotal","LabRules","RuleSource","Reconnects"
+"2026-11-29T12:29:11.6110390-05:00","PowerShell","1","SRV-01","True","7.4","9.4","True","31","31","3","Local","0"
+"2026-11-29T12:34:24.7057566-05:00","Netsh","1","SRV-01","True","6.2","9.1","True","31","31","3","Local","0"
+"2026-11-29T12:37:15.6737592-05:00","Netsh","1","SRV-01","True","7.6","10.4","True","31","31","3","Local","0"
+"2026-11-29T12:42:57.5174098-05:00","GPO","1","SRV-01","True","35.8","38.5","True","33","33","3","GroupPolicy","0"
